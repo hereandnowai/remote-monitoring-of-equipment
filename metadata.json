@@ -1,0 +1,6 @@
+{
+  "name": "Remote Monitoring of Equipment",
+  "description": "An AI-driven dashboard for real-time monitoring of industrial equipment, featuring predictive maintenance, anomaly detection, and health scoring.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
